@@ -1,0 +1,55 @@
+{
+  "name": "opencode-claude-limits",
+  "version": "0.1.0",
+  "description": "Claude subscription limits (5-hour, weekly, per-model) in the OpenCode v2 sidebar.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-tui",
+    "sidebar",
+    "claude",
+    "claude-code",
+    "anthropic",
+    "usage",
+    "rate-limit"
+  ],
+  "exports": {
+    "./tui": "./dist/tui.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "prepack": "bun scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.9.0",
+    "@opentui/solid": ">=0.9.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.4.3",
+    "@opencode/theme": "2.4.3",
+    "@opentui/core": "0.9.12",
+    "@opentui/solid": "0.9.12",
+    "@types/bun": "latest",
+    "@types/node": "latest",
+    "solid-js": "1.9.12",
+    "typescript": "latest"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
