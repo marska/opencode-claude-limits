@@ -6,11 +6,11 @@ plan has them, the weekly Opus and Sonnet windows.
 ```
 Claude limits
 5h     █████████░  85% 1h 39m
-Week   ████░░░░░░  41% Fri 19:00
+Week   ████░░░░░░  41% 4d 6h 21m
 ```
 
 - The bar turns orange from 50 % and red from 80 %.
-- The 5-hour window shows a countdown; longer windows show the local weekday and time of the reset.
+- Every window shows a countdown to its reset, e.g. `4h 41m` or `4d 6h 21m`.
 - Numbers refresh every 5 minutes and after each finished turn. `/claude-limits` (or the command palette) refreshes now.
 - If the endpoint fails or rate-limits you, the last numbers stay on screen with a one-line reason and a retry hint.
 

@@ -5,7 +5,7 @@ test("formatDuration", () => {
   expect(formatDuration(10_000)).toBe("<1m")
   expect(formatDuration(5 * 60_000)).toBe("5m")
   expect(formatDuration(134 * 60_000)).toBe("2h 14m")
-  expect(formatDuration((3 * 24 + 4) * 3_600_000)).toBe("3d 4h")
+  expect(formatDuration((3 * 24 + 4) * 3_600_000)).toBe("3d 4h 0m")
   expect(formatDuration(-5)).toBe("<1m")
 })
 
@@ -19,11 +19,10 @@ test("bar fills proportionally and clamps", () => {
   expect(bar(250, 10).empty).toBe("")
 })
 
-test("formatReset: countdown for 5h and near resets, weekday for far ones", () => {
+test("formatReset counts down every window", () => {
   const now = new Date("2026-12-01T10:00:00Z")
-  expect(formatReset(new Date("2026-12-01T12:14:00Z"), now, "five_hour")).toBe("2h 14m")
-  expect(formatReset(new Date("2026-12-01T20:00:00Z"), now, "seven_day")).toBe("10h 0m")
-  expect(formatReset(new Date("2026-12-01T09:00:00Z"), now, "five_hour")).toBe("resetting")
-  expect(formatReset(null, now, "seven_day")).toBe("")
-  expect(formatReset(new Date("2026-12-05T17:00:00Z"), now, "seven_day")).toMatch(/\d{2}:\d{2}$/)
+  expect(formatReset(new Date("2026-12-01T12:14:00Z"), now)).toBe("2h 14m")
+  expect(formatReset(new Date("2026-12-05T16:21:00Z"), now)).toBe("4d 6h 21m")
+  expect(formatReset(new Date("2026-12-01T09:00:00Z"), now)).toBe("resetting")
+  expect(formatReset(null, now)).toBe("")
 })

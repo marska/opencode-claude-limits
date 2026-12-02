@@ -20,7 +20,7 @@ export function buildRows(state: UsageState, now: Date, options: Pick<Options, "
         label: w.label.padEnd(7),
         ...bar(w.utilization, BAR_WIDTH),
         percent: ` ${String(Math.round(w.utilization)).padStart(3)}%`,
-        reset: ` ${formatReset(w.resetsAt, now, w.id)}`,
+        reset: ` ${formatReset(w.resetsAt, now)}`,
         tone: toneFor(w.utilization),
       })
     }
