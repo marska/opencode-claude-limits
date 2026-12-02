@@ -3,11 +3,7 @@
 Your Claude subscription limits in the OpenCode v2 sidebar: the 5-hour window, the weekly window and, when your
 plan has them, the weekly Opus and Sonnet windows.
 
-```
-Claude limits
-5h     █████████░  85% 1h 39m
-Week   ████░░░░░░  41% 4d 6h 21m
-```
+![Claude limits panel in the OpenCode sidebar](docs/screenshot.png)
 
 - The bar turns orange from 50 % and red from 80 %.
 - Every window shows a countdown to its reset, e.g. `4h 41m` or `4d 6h 21m`.
