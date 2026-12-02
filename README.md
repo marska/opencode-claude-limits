@@ -15,6 +15,7 @@ plan has them, the weekly Opus and Sonnet windows.
 - OpenCode v2 (a plugin API with TUI slots, `>= 2.4`).
 - A Claude subscription (Pro or Max) with Claude Code signed in on the same machine (`claude`). API-key accounts have
   no such limits and show an error.
+- Tested on Linux. The macOS Keychain lookup is implemented but has not been tried on a real Mac.
 
 ## Install
 

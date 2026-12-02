@@ -4,6 +4,14 @@
   "description": "Claude subscription limits (5-hour, weekly, per-model) in the OpenCode v2 sidebar.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marska/opencode-claude-limits.git"
+  },
+  "homepage": "https://github.com/marska/opencode-claude-limits#readme",
+  "bugs": {
+    "url": "https://github.com/marska/opencode-claude-limits/issues"
+  },
   "keywords": [
     "opencode",
     "opencode-plugin",
@@ -40,10 +48,10 @@
     "@opencode/theme": "2.4.3",
     "@opentui/core": "0.9.12",
     "@opentui/solid": "0.9.12",
-    "@types/bun": "latest",
-    "@types/node": "latest",
+    "@types/bun": "1.4.5",
+    "@types/node": "26.6.11",
     "solid-js": "1.9.12",
-    "typescript": "latest"
+    "typescript": "7.0.2"
   },
   "sideEffects": false,
   "engines": {

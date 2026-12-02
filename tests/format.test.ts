@@ -9,7 +9,7 @@ test("formatDuration", () => {
   expect(formatDuration(-5)).toBe("<1m")
 })
 
-test("toneFor uses the status-line thresholds", () => {
+test("toneFor switches colour at 50 % and 80 %", () => {
   expect([0, 49.9, 50, 79.9, 80, 100].map(toneFor)).toEqual(["success", "success", "warning", "warning", "error", "error"])
 })
 

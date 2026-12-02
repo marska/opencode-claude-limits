@@ -18,7 +18,7 @@ export function formatReset(resetsAt: Date | null, now: Date): string {
   return left <= 0 ? "resetting" : formatDuration(left)
 }
 
-/** Same thresholds as the Claude Code status line: orange from 50 %, red from 80 %. */
+/** Orange from 50 %, red from 80 %. */
 export function toneFor(percent: number): Tone {
   if (percent >= 80) return "error"
   if (percent >= 50) return "warning"

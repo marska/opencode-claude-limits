@@ -43,7 +43,7 @@ function decode(content: string | null): CacheFile | null {
 }
 
 function toSnapshot(file: CacheFile): UsageSnapshot | null {
-  if (!file.snapshot) return null
+  if (!Array.isArray(file.snapshot?.windows)) return null
   const windows: UsageWindow[] = file.snapshot.windows.map((w) => ({
     ...w,
     resetsAt: w.resetsAt === null ? null : new Date(w.resetsAt),

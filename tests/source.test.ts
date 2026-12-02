@@ -87,3 +87,10 @@ test("a corrupt cache file is ignored", async () => {
   expect((await source.get(60_000)).snapshot).not.toBeNull()
   expect(calls()).toBe(1)
 })
+
+test("a cache file with a malformed snapshot is refetched", async () => {
+  await Bun.write(join(dir, "usage.json"), JSON.stringify({ fetchedAt: 1_000_000, snapshot: {} }))
+  const { source, calls } = make({})
+  expect((await source.get(60_000)).snapshot).not.toBeNull()
+  expect(calls()).toBe(1)
+})
